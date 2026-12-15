@@ -7,9 +7,11 @@ Single-file visual design portfolio for Anna Lovsky.
 Upload only:
 
 - `index.html`
+- `favicon.png`
+- `apple-touch-icon.png`
 - `README.md`
 
-The images are already embedded inside `index.html`.
+The project images and logo are already embedded inside `index.html`. The two icon files must sit next to `index.html`.
 
 ## How to view
 
